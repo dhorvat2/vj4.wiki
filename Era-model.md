@@ -1,1 +1,1 @@
-![My Unicorn](https://github.com/unicorn.png)
+![My Unicorn](https://github.com/dhorvat2/UMLmodeli/blob/master/era.png)
