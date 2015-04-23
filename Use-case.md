@@ -1,0 +1,1 @@
+![use-case](https://github.com/dhorvat2/UMLmodeli/blob/master/usecase.png)
